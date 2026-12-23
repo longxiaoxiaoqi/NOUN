@@ -1,0 +1,11 @@
+/build/
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+*.jsonl
+*.tmp
+*.log
+preferences.json
+windows-*.json
