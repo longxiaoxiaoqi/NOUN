@@ -3,11 +3,15 @@ NOUN · Windows 11 desktop widget for Codex quota, token activity and usage hist
 
 一个显示 Codex 剩余额度的轻量桌面小组件。使用 C#、Windows Forms 和 GDI+，无需 Electron、WebView 或常驻后台服务。支持简体中文与英文。
 
+## Windows 11 x64 下载 · v1.0.0
+
+[便携版 NOUN.exe · 84.5 KiB](https://github.com/longxiaoxiaoqi/NOUN/raw/refs/heads/main/downloads/v1.0.0/NOUN.exe)　|　[安装版 NOUN-Setup.msi · 64 KiB](https://github.com/longxiaoxiaoqi/NOUN/raw/refs/heads/main/downloads/v1.0.0/NOUN-Setup.msi)　|　[SHA-256 校验值](downloads/v1.0.0/SHA256SUMS.txt)
+
 ## 开始使用
 
 适用于 Windows 11 x64 和 .NET Framework 4.8 或更高版本。两种方式选一种即可。
 
-- **便携版**　解压后打开 `NOUN.exe`。退出时右键托盘图标。配置和历史仍保存在当前用户的本地应用数据目录。
+- **便携版**　下载后打开 `NOUN.exe`。退出时右键托盘图标。配置和历史仍保存在当前用户的本地应用数据目录。
 - **安装版**　打开 `NOUN-Setup.msi`，从开始菜单启动 NOUN。安装目标为 `%LOCALAPPDATA%\Programs\NOUN`。卸载前先退出程序，在 Windows 已安装的应用中卸载。卸载保留个人设置和统计。
 
 本版本未做代码签名。请从可信来源获取，也可以在本地构建。已验证 MSI 内嵌文件与便携版逐字节相同，尚未完成实际安装和卸载测试。
