@@ -57,6 +57,10 @@ NOUN · Windows 11 desktop widget for Codex quota, token activity and usage hist
 
 确认进入新窗口后，按上一轮最后可见的剩余比例记一次未用估值，计入旧窗口重置所在日期。未观察到的周期不补造。若所选期间存在缺少估值的周期，合计显示横线。利用率是已记录周期的平均使用比例，尚无已结束周期时显示当前 5 小时用量。
 
+## 开发交接
+
+[Codex 开发指引](AGENTS.md) · [项目状态、复现样例和验收清单](HANDOFF.md)
+
 ## 从源码构建
 
 Windows 11 x64，Visual Studio 2022 或更高版本的 Build Tools，含 .NET 桌面生成工具、Roslyn 和 .NET Framework 4.8。使用 PowerShell 在仓库根目录运行。
